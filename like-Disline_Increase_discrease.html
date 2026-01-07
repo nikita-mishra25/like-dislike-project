@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Like Dislike Toggle</title>
+  <style>
+    button
+    {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      background-color: greenyellow;
+      color: blue;
+    }
+    span
+    {
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+  <script>
+    var like = 0;
+    var dislike = 0;
+    function increaseLike()
+     {
+      like = like + 1;
+
+      if (dislike > 0)
+       {
+        dislike = dislike - 1;
+      }
+
+      document.getElementById("likeCount").innerText = like;
+      document.getElementById("dislikeCount").innerText = dislike;
+    }
+
+    function increaseDislike()
+     {
+      dislike = dislike + 1;
+
+      if (like > 0)
+       {
+        like = like - 1;
+      }
+
+      document.getElementById("likeCount").innerText = like;
+      document.getElementById("dislikeCount").innerText = dislike;
+    }
+  </script>
+
+</head>
+<body>
+<center>
+  <button onclick="increaseLike()">👍 Like</button>
+  <span id="likeCount">0</span>
+
+  <button onclick="increaseDislike()">👎 Dislike</button>
+  <span id="dislikeCount">0</span>
+
+  </center>
+</body>
+</html>
